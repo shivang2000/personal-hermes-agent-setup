@@ -20,17 +20,17 @@
       "schedule_display": "every 60m",
       "repeat": {
         "times": null,
-        "completed": 3548
+        "completed": 3549
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-06-21T05:58:54.658728+05:30",
-      "next_run_at": "2026-12-07T12:41:28.297039+05:30",
-      "last_run_at": "2026-12-07T10:40:37.505591+05:30",
-      "last_status": "error",
-      "last_error": "Script exited with code 1\nstderr:\nTraceback (most recent call last):\n  File \"<string>\", line 16, in <module>\n    exec(code, main.__dict__)\n    ~~~~^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/shivang/.hermes/scripts/sync_personal_hermes_repo.py\", line 266, in <module>\n    sys.exit(main())\n             ~~~~^^\n  File \"/Users/shivang/.hermes/scripts/sync_personal_hermes_repo.py\", line 257, in main\n    push = run([\"git\", \"push\", \"-u\", \"origin\", \"main\"], cwd=REPO)\n  File \"/Users/shivang/.hermes/scripts/sync_personal_hermes_repo.py\", line 44, in run\n    return subprocess.run(cmd, cwd=cwd, check=check, text=True, stdout=subprocess.PIPE, stderr=subprocess.STDOUT)\n           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/shivang/.hermes/tools/python-3.14.9+202****1021-darwin-arm64/lib/python3.14/subprocess.py\", line 578, in run\n    raise CalledProcessError(retcode, process.args,\n                             output=stdout, stderr=stderr)\nsubprocess.CalledProcessError: Command '['git', 'push', '-u', 'origin', 'main']' returned non-zero exit status 1.",
+      "next_run_at": "2026-12-07T13:42:28.310597+05:30",
+      "last_run_at": "2026-12-07T11:41:33.664898+05:30",
+      "last_status": "ok",
+      "last_error": null,
       "last_delivery_error": null,
       "deliver": "local",
       "origin": {
@@ -44,21 +44,21 @@
       ],
       "workdir": null,
       "fire_claim": {
-        "at": "2026-12-07T11:41:28.299746+05:30",
-        "by": "shivangtekiMacBook-Pro-6.local:24650:d753bd4b845845a2b85bb278f64ff1e9"
+        "at": "2026-12-07T12:42:28.313263+05:30",
+        "by": "shivangtekiMacBook-Pro-6.local:24650:d88d2576f16e4c72b9affcb1adc343fe"
       },
       "last_dispatch": {
-        "scheduled_at": "2026-12-07T11:40:37.505591+05:30",
-        "dispatched_at": "2026-12-07T11:41:28.271211+05:30",
-        "lateness_seconds": 50.8,
+        "scheduled_at": "2026-12-07T12:41:33.664898+05:30",
+        "dispatched_at": "2026-12-07T12:42:28.286161+05:30",
+        "lateness_seconds": 54.6,
         "kind": "on_time"
       },
-      "failure_streak": 1,
+      "failure_streak": 0,
       "last_failure": {
         "at": "2026-12-07T10:40:37.505591+05:30",
         "detail": "Script exited with code 1\nstderr:\nTraceback (most recent call last):\n  File \"<string>\", line 16, in <module>\n    exec(code, main.__dict__)\n    ~~~~^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/shivang/.hermes/scripts/sync_personal_hermes_repo.py\", line 266, in <module>\n    sys.exit(main())\n             ~~~~^^\n  File \"/Users/shivang/.hermes/scripts/sync_personal_hermes_repo.py\", line 257, in main\n    push = run([\"git\", \"push\", \"-u\", \"origin\", \"main\"], cwd=REPO)\n  File \"/Users/shivang/.hermes/scripts/sync_personal_hermes_repo.py\", line 44, in run\n    return subprocess.run(cmd, cwd=cwd, check=check, text=True, stdout=subprocess.PIPE, stderr=subprocess.STDOUT)\n           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/shivang/.hermes/tools/python-3.14.9+202****1021-darwin-arm64/lib/python3.14/subprocess.py\", line 578, in run\n    raise CalledProcessError(retcode, process.args,\n                             output=stdout, stderr=stderr)\nsubprocess.CalledProcessError: Command '['git', 'push', '-u', 'origin', 'main']' returned non-zero exit status 1."
       }
     }
   ],
-  "updated_at": "2026-12-07T11:41:28.300257+05:30"
+  "updated_at": "2026-12-07T12:42:28.313611+05:30"
 }
