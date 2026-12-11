@@ -20,15 +20,15 @@
       "schedule_display": "every 60m",
       "repeat": {
         "times": null,
-        "completed": 3646
+        "completed": 3647
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-06-21T05:58:54.658728+05:30",
-      "next_run_at": "2026-12-11T16:20:25.636808+05:30",
-      "last_run_at": "2026-12-11T14:19:30.968517+05:30",
+      "next_run_at": "2026-12-11T17:21:25.684103+05:30",
+      "last_run_at": "2026-12-11T15:20:30.776524+05:30",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -44,13 +44,13 @@
       ],
       "workdir": null,
       "fire_claim": {
-        "at": "2026-12-11T15:20:25.639506+05:30",
-        "by": "shivangtekiMacBook-Pro-6.local:24650:f80da8800e4241cd936f1d83eb5c5d19"
+        "at": "2026-12-11T16:21:25.687345+05:30",
+        "by": "shivangtekiMacBook-Pro-6.local:24650:9ee5d564f2404b559a2489a8d3e2660d"
       },
       "last_dispatch": {
-        "scheduled_at": "2026-12-11T15:19:30.968517+05:30",
-        "dispatched_at": "2026-12-11T15:20:25.613072+05:30",
-        "lateness_seconds": 54.6,
+        "scheduled_at": "2026-12-11T16:20:30.776524+05:30",
+        "dispatched_at": "2026-12-11T16:21:25.650659+05:30",
+        "lateness_seconds": 54.9,
         "kind": "on_time"
       },
       "failure_streak": 0,
@@ -60,5 +60,5 @@
       }
     }
   ],
-  "updated_at": "2026-12-11T15:20:25.640006+05:30"
+  "updated_at": "2026-12-11T16:21:25.687741+05:30"
 }
