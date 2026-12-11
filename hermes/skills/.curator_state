@@ -1,9 +1,9 @@
 {
-  "last_report_path": "/Users/shivang/.hermes/logs/curator/20261204-090447",
-  "last_run_at": "2026-12-04T09:04:47.882593+00:00",
-  "last_run_duration_seconds": 0.222166,
-  "last_run_summary": "auto: no changes; llm: skipped (consolidation off)",
+  "last_report_path": "/Users/shivang/.hermes/logs/curator/20261211-091134",
+  "last_run_at": "2026-12-11T09:11:34.487371+00:00",
+  "last_run_duration_seconds": 0.501051,
+  "last_run_summary": "auto: 1 archived; llm: skipped (consolidation off)",
   "last_run_summary_shown_at": "2026-11-06T07:30:59.235494+00:00",
   "paused": false,
-  "run_count": 28
+  "run_count": 29
 }
