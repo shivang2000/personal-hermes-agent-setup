@@ -1,7 +1,55 @@
 {
-  "updated_at": "2026-12-13T18:46:03.423816",
+  "updated_at": "2026-12-13T21:50:16.382169",
   "platforms": {
     "discord": [
+      {
+        "id": "1516791937737429045",
+        "name": "general",
+        "guild": "Shivang Hermes AI",
+        "type": "channel"
+      },
+      {
+        "id": "1516818210463154246",
+        "name": "tweets-automation",
+        "guild": "Shivang Hermes AI",
+        "type": "channel"
+      },
+      {
+        "id": "1516909713533702214",
+        "name": "personal-hermes-agent",
+        "guild": "Shivang Hermes AI",
+        "type": "channel"
+      },
+      {
+        "id": "1516909789949460500",
+        "name": "office-hermes-agent",
+        "guild": "Shivang Hermes AI",
+        "type": "channel"
+      },
+      {
+        "id": "1518059932123926658",
+        "name": "tech-news",
+        "guild": "Shivang Hermes AI",
+        "type": "channel"
+      },
+      {
+        "id": "1518239305619738684",
+        "name": "job-search-cron-personal",
+        "guild": "Shivang Hermes AI",
+        "type": "channel"
+      },
+      {
+        "id": "1518239399274479747",
+        "name": "job-search-global",
+        "guild": "Shivang Hermes AI",
+        "type": "channel"
+      },
+      {
+        "id": "1525476646176690297",
+        "name": "trading-bot",
+        "guild": "Shivang Hermes AI",
+        "type": "channel"
+      },
       {
         "id": "1560347182421516440:1560347182421516440",
         "name": "Shivang Hermes AI / #tweets-automation / today we setup cliproxy with t3 code add some tweet on it and how nice felt a... / topic 1560347182421516440",
