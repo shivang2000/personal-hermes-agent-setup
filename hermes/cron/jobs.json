@@ -20,17 +20,17 @@
       "schedule_display": "every 60m",
       "repeat": {
         "times": null,
-        "completed": 3697
+        "completed": 3698
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-06-21T05:58:54.658728+05:30",
-      "next_run_at": "2026-12-14T18:31:21.042083+05:30",
-      "last_run_at": "2026-12-14T16:19:49.266274+05:30",
-      "last_status": "error",
-      "last_error": "Script exited with code 1\nstderr:\nTraceback (most recent call last):\n  File \"<string>\", line 16, in <module>\n    exec(code, main.__dict__)\n    ~~~~^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/shivang/.hermes/scripts/sync_personal_hermes_repo.py\", line 266, in <module>\n    sys.exit(main())\n             ~~~~^^\n  File \"/Users/shivang/.hermes/scripts/sync_personal_hermes_repo.py\", line 257, in main\n    push = run([\"git\", \"push\", \"-u\", \"origin\", \"main\"], cwd=REPO)\n  File \"/Users/shivang/.hermes/scripts/sync_personal_hermes_repo.py\", line 44, in run\n    return subprocess.run(cmd, cwd=cwd, check=check, text=True, stdout=subprocess.PIPE, stderr=subprocess.STDOUT)\n           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/shivang/.hermes/tools/python-3.14.9+202****1021-darwin-arm64/lib/python3.14/subprocess.py\", line 578, in run\n    raise CalledProcessError(retcode, process.args,\n                             output=stdout, stderr=stderr)\nsubprocess.CalledProcessError: Command '['git', 'push', '-u', 'origin', 'main']' returned non-zero exit status 1.",
+      "next_run_at": "2026-12-14T19:33:47.748384+05:30",
+      "last_run_at": "2026-12-14T17:31:52.298094+05:30",
+      "last_status": "ok",
+      "last_error": null,
       "last_delivery_error": null,
       "deliver": "local",
       "origin": {
@@ -44,21 +44,21 @@
       ],
       "workdir": null,
       "fire_claim": {
-        "at": "2026-12-14T17:31:21.045278+05:30",
-        "by": "shivangtekiMacBook-Pro-6.local:24650:88148e7a3c63478da2d59875efa1a2c9"
+        "at": "2026-12-14T18:33:47.750616+05:30",
+        "by": "shivangtekiMacBook-Pro-6.local:24650:0a28b33f131b479480fcc97daeaef751"
       },
       "last_dispatch": {
-        "scheduled_at": "2026-12-14T17:19:49.266274+05:30",
-        "dispatched_at": "2026-12-14T17:31:21.010543+05:30",
-        "lateness_seconds": 691.7,
-        "kind": "late"
+        "scheduled_at": "2026-12-14T18:31:52.298094+05:30",
+        "dispatched_at": "2026-12-14T18:33:47.713701+05:30",
+        "lateness_seconds": 115.4,
+        "kind": "on_time"
       },
-      "failure_streak": 1,
+      "failure_streak": 0,
       "last_failure": {
         "at": "2026-12-14T16:19:49.266274+05:30",
         "detail": "Script exited with code 1\nstderr:\nTraceback (most recent call last):\n  File \"<string>\", line 16, in <module>\n    exec(code, main.__dict__)\n    ~~~~^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/shivang/.hermes/scripts/sync_personal_hermes_repo.py\", line 266, in <module>\n    sys.exit(main())\n             ~~~~^^\n  File \"/Users/shivang/.hermes/scripts/sync_personal_hermes_repo.py\", line 257, in main\n    push = run([\"git\", \"push\", \"-u\", \"origin\", \"main\"], cwd=REPO)\n  File \"/Users/shivang/.hermes/scripts/sync_personal_hermes_repo.py\", line 44, in run\n    return subprocess.run(cmd, cwd=cwd, check=check, text=True, stdout=subprocess.PIPE, stderr=subprocess.STDOUT)\n           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/shivang/.hermes/tools/python-3.14.9+202****1021-darwin-arm64/lib/python3.14/subprocess.py\", line 578, in run\n    raise CalledProcessError(retcode, process.args,\n                             output=stdout, stderr=stderr)\nsubprocess.CalledProcessError: Command '['git', 'push', '-u', 'origin', 'main']' returned non-zero exit status 1."
       }
     }
   ],
-  "updated_at": "2026-12-14T17:31:21.045736+05:30"
+  "updated_at": "2026-12-14T18:33:47.750819+05:30"
 }
